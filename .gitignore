@@ -1,0 +1,9 @@
+# Ignore config files
+db.php
+
+# Ignore XAMPP / local files
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
